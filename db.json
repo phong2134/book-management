@@ -1,0 +1,29 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "bookName": "Harry Potter và Hòn Đá Phù Thủy",
+      "studentName": "Nguyễn Văn A",
+      "borrowDate": "2024-04-10",
+      "returnDate": "2024-04-17",
+      "status": "Đã trả"
+    },
+    {
+      "id": "2",
+      "bookName": "Đắc Nhân Tâm",
+      "studentName": "Trần Thị B",
+      "borrowDate": "2024-05-01",
+      "returnDate": "2024-05-15",
+      "status": "Chưa trả"
+    },
+    {
+      "id": "1772390150435",
+      "bookName": "d",
+      "studentName": "d",
+      "borrowDate": "2026-03-02",
+      "returnDate": "2026-03-07",
+      "status": "Đã trả"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
